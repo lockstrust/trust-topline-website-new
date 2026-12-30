@@ -9,17 +9,29 @@
  if(wa){if(cfg.whatsappDigits){wa.href="https://wa.me/"+cfg.whatsappDigits;}else{wa.hidden=true;}}
  const grid=$("#productGrid");
  if(grid){
-   const filters=$("#categoryFilters"), search=$("#searchInput"), total=$("#productTotal"), empty=$("#emptyState");
-   const categories=[...new Set(products.map(p=>p.category).filter(Boolean))]; let active="";
-   filters.innerHTML=categories.map(c=>`<button class="filter-btn" data-category="${esc(c)}">${esc(c)}</button>`).join("");
+   const filters=$("#categoryFilters"), search=$("#searchInput"), total=$("#productTotal"), empty=$("#emptyState"), more=$("#viewMoreProducts");
+   const categories=[...new Set(products.map(p=>p.category).filter(Boolean))];
+   const defaultCategory=categories.includes("Main Door Locks")?"Main Door Locks":(categories[0]||"");
+   let active=defaultCategory, expanded=false;
+   filters.innerHTML=categories.map(c=>`<button type="button" class="filter-btn ${c===active?"active":""}" data-category="${esc(c)}" aria-pressed="${c===active}">${esc(c)}</button>`).join("");
    function render(){
      const q=(search.value||"").toLowerCase().trim();
-     const shown=products.filter(p=>(!active||p.category===active)&&[p.name,p.category,p.model,p.short].join(" ").toLowerCase().includes(q));
-     total.textContent=String(shown.length).padStart(2,"0")+" PRODUCTS"; empty.hidden=shown.length>0;
+     const matching=products.filter(p=>p.category===active&&[p.name,p.category,p.model,p.short].join(" ").toLowerCase().includes(q));
+     const limit=expanded?matching.length:6;
+     const shown=matching.slice(0,limit);
+     total.textContent=String(matching.length).padStart(2,"0")+" PRODUCTS";
+     empty.hidden=matching.length>0;
      grid.innerHTML=shown.map(p=>`<a class="product-card" href="product.html?id=${encodeURIComponent(p.id)}"><div class="product-image">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}">`:`<div class="image-placeholder"><span>TRUST TOPLINE</span><small>ADD PRODUCT IMAGE</small></div>`}<span class="card-arrow">↗</span></div><div class="product-meta"><span>${esc(p.category||"Collection")}</span><span>${esc(p.model||"")}</span></div><h3>${esc(p.name)}</h3><p>${esc(p.short||"")}</p></a>`).join("");
+     if(more){
+       more.hidden=matching.length<=6;
+       more.textContent=expanded?"Show fewer products ↑":"View more products ↓";
+       more.setAttribute("aria-expanded",String(expanded));
+     }
    }
-   filters.addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;active=b.dataset.category;filters.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));render();});
-   search.addEventListener("input",render); render();
+   filters.addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;active=b.dataset.category;expanded=false;filters.querySelectorAll("button").forEach(x=>{const selected=x===b;x.classList.toggle("active",selected);x.setAttribute("aria-pressed",String(selected));});render();});
+   search.addEventListener("input",()=>{expanded=false;render();});
+   if(more)more.addEventListener("click",()=>{expanded=!expanded;render();});
+   render();
  }
  const detail=$("#productDetail");
  if(detail){
