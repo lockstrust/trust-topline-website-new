@@ -1,0 +1,45 @@
+TRUST TOPLINE — HOW TO ADD MORE PRODUCT PHOTOS
+================================================
+
+Each product now has its own folder inside:
+assets/products/
+
+Examples:
+assets/products/tri-bolt/
+assets/products/round-cp/
+assets/products/rock/
+
+Each folder already contains the product's current photo as 01.jpg.
+
+TO ADD MORE PHOTOS TO A PRODUCT
+1. Open assets/products/ in your extracted website folder.
+2. Open the folder matching the product ID/name. The folder names are lowercase with hyphens.
+   Example: for Tri-Bolt, open assets/products/tri-bolt/.
+3. Copy your extra product photos into that folder.
+4. Rename them in order:
+      01.jpg  (existing main photo — keep this)
+      02.jpg  (your second photo)
+      03.jpg  (your third photo)
+      04.jpg  (your fourth photo)
+      ...
+   You can add up to 12 photos per product.
+5. Use JPG/JPEG images. Keep numbering continuous (do not skip a number).
+6. Upload the new/changed photo files to the SAME folder in GitHub and commit.
+7. Refresh the website. Open the product page; the photos will appear as selectable thumbnails.
+
+IMPORTANT
+- Do not rename or delete 01.jpg unless you intentionally want to change the main photo.
+- Do not put photos in the general assets/ folder or another product's folder.
+- Do not change products.js or app.js when adding photos with the numbered JPG naming system.
+- Product cards use 01.jpg as the cover image. The product detail page shows all numbered photos.
+- Keep individual images reasonably compressed (ideally below 1–2 MB) for faster mobile loading.
+
+PRODUCT FOLDER NAMES
+The folder name is the product ID. Examples:
+tri-bolt, magnum, rim-latch, oreo, oscar, crysta, lego, kia, scorpio, duster,
+elite, thar, ryder, sonata, eco-lockcase, euro-profile-cylinder,
+cupboard-sliding-ultra-key, cupboard-sliding-wave-key,
+butterfly-ivory-cupboard-lock, guru-cupboard-lock, rex-cupboard-lock,
+profile-sliding-drawer-lock, push-lock, tfl-009, lava, yuva-black, yuva-chrome,
+rock, butterfly-drawer-lock, cyl-sliding-23mm, cyl-sliding-32mm, round-cp,
+cranke-cp.
