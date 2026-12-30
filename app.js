@@ -9,29 +9,17 @@
  if(wa){if(cfg.whatsappDigits){wa.href="https://wa.me/"+cfg.whatsappDigits;}else{wa.hidden=true;}}
  const grid=$("#productGrid");
  if(grid){
-   const filters=$("#categoryFilters"), search=$("#searchInput"), total=$("#productTotal"), empty=$("#emptyState"), more=$("#viewMoreProducts");
-   const categories=[...new Set(products.map(p=>p.category).filter(Boolean))];
-   const defaultCategory=categories.includes("Main Door Locks")?"Main Door Locks":(categories[0]||"");
-   let active=defaultCategory, expanded=false;
-   filters.innerHTML=categories.map(c=>`<button type="button" class="filter-btn ${c===active?"active":""}" data-category="${esc(c)}" aria-pressed="${c===active}">${esc(c)}</button>`).join("");
+   const filters=$("#categoryFilters"), search=$("#searchInput"), total=$("#productTotal"), empty=$("#emptyState");
+   const categories=[...new Set(products.map(p=>p.category).filter(Boolean))]; let active="";
+   filters.innerHTML=categories.map(c=>`<button class="filter-btn" data-category="${esc(c)}">${esc(c)}</button>`).join("");
    function render(){
      const q=(search.value||"").toLowerCase().trim();
-     const matching=products.filter(p=>p.category===active&&[p.name,p.category,p.model,p.short].join(" ").toLowerCase().includes(q));
-     const limit=expanded?matching.length:6;
-     const shown=matching.slice(0,limit);
-     total.textContent=String(matching.length).padStart(2,"0")+" PRODUCTS";
-     empty.hidden=matching.length>0;
+     const shown=products.filter(p=>(!active||p.category===active)&&[p.name,p.category,p.model,p.short].join(" ").toLowerCase().includes(q));
+     total.textContent=String(shown.length).padStart(2,"0")+" PRODUCTS"; empty.hidden=shown.length>0;
      grid.innerHTML=shown.map(p=>`<a class="product-card" href="product.html?id=${encodeURIComponent(p.id)}"><div class="product-image">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}">`:`<div class="image-placeholder"><span>TRUST TOPLINE</span><small>ADD PRODUCT IMAGE</small></div>`}<span class="card-arrow">↗</span></div><div class="product-meta"><span>${esc(p.category||"Collection")}</span><span>${esc(p.model||"")}</span></div><h3>${esc(p.name)}</h3><p>${esc(p.short||"")}</p></a>`).join("");
-     if(more){
-       more.hidden=matching.length<=6;
-       more.textContent=expanded?"Show fewer products ↑":"View more products ↓";
-       more.setAttribute("aria-expanded",String(expanded));
-     }
    }
-   filters.addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;active=b.dataset.category;expanded=false;filters.querySelectorAll("button").forEach(x=>{const selected=x===b;x.classList.toggle("active",selected);x.setAttribute("aria-pressed",String(selected));});render();});
-   search.addEventListener("input",()=>{expanded=false;render();});
-   if(more)more.addEventListener("click",()=>{expanded=!expanded;render();});
-   render();
+   filters.addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;active=b.dataset.category;filters.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));render();});
+   search.addEventListener("input",render); render();
  }
  const detail=$("#productDetail");
  if(detail){
@@ -40,7 +28,29 @@
    else{
      document.title=p.name+" — TRUST TOPLINE";
      const specs=(p.specs||[]).map(s=>`<div class="spec-row"><span>${esc(s[0])}</span><b>${esc(s[1])}</b></div>`).join("");
-     detail.innerHTML=`<div class="detail-grid"><div class="detail-image">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}">`:`<div class="image-placeholder"><span>TRUST TOPLINE</span><small>ADD PRODUCT IMAGE</small></div>`}</div><div class="detail-copy"><div class="eyebrow">${esc(p.category||"PRODUCT")} ${p.model?" / "+esc(p.model):""}</div><h1>${esc(p.name)}</h1><p class="detail-lead">${esc(p.description||p.short||"")}</p><div class="detail-specs">${specs}</div>${p.variants?.length?`<div class="variants"><span>AVAILABLE VARIANTS</span><p>${p.variants.map(esc).join(" · ")}</p></div>`:""}${cfg.whatsappDigits?`<a class="whatsapp-button dark" href="https://wa.me/${esc(cfg.whatsappDigits)}?text=${encodeURIComponent("Hello, I would like to enquire about "+p.name+" ("+p.model+").")}" target="_blank" rel="noopener">Enquire about this product <span>↗</span></a>`:`<a class="whatsapp-button dark" href="index.html#contact">Contact our team <span>↗</span></a>`}</div></div>`;
+     detail.innerHTML=`<div class="detail-grid"><div class="detail-gallery"><div class="detail-image" id="productGalleryMain">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}">`:`<div class="image-placeholder"><span>TRUST TOPLINE</span><small>ADD PRODUCT IMAGE</small></div>`}</div><div class="gallery-thumbnails" id="productGalleryThumbs" aria-label="More product photos"></div></div><div class="detail-copy"><div class="eyebrow">${esc(p.category||"PRODUCT")} ${p.model?" / "+esc(p.model):""}</div><h1>${esc(p.name)}</h1><p class="detail-lead">${esc(p.description||p.short||"")}</p><div class="detail-specs">${specs}</div>${p.variants?.length?`<div class="variants"><span>AVAILABLE VARIANTS</span><p>${p.variants.map(esc).join(" · ")}</p></div>`:""}${cfg.whatsappDigits?`<a class="whatsapp-button dark" href="https://wa.me/${esc(cfg.whatsappDigits)}?text=${encodeURIComponent("Hello, I would like to enquire about "+p.name+" ("+p.model+").")}" target="_blank" rel="noopener">Enquire about this product <span>↗</span></a>`:`<a class="whatsapp-button dark" href="index.html#contact">Contact our team <span>↗</span></a>`}</div></div>`;
+     // Automatically load 01.jpg, 02.jpg, 03.jpg... from this product's folder.
+     // Add photos with sequential names; no JavaScript edits are needed.
+     if(p.image){
+       const folder=p.image.slice(0,p.image.lastIndexOf('/')+1), main=$('#productGalleryMain'), thumbs=$('#productGalleryThumbs');
+       const found=[]; let index=1;
+       const probe=()=>{
+         if(index>12){renderGallery();return;}
+         const src=folder+String(index).padStart(2,'0')+'.jpg';
+         const test=new Image();
+         test.onload=()=>{found.push(src);index++;probe();};
+         test.onerror=()=>renderGallery();
+         test.src=src;
+       };
+       function renderGallery(){
+         if(!found.length)return;
+         main.innerHTML=`<img src="${esc(found[0])}" alt="${esc(p.name)} photo 1" id="productGallerySelected">`;
+         if(found.length>1){thumbs.innerHTML=found.map((src,i)=>`<button class="gallery-thumb ${i===0?'active':''}" type="button" data-photo="${i}" aria-label="View photo ${i+1}"><img src="${esc(src)}" alt=""></button>`).join('');
+           thumbs.addEventListener('click',e=>{const b=e.target.closest('button[data-photo]');if(!b)return;const i=Number(b.dataset.photo);$('#productGallerySelected').src=found[i];$('#productGallerySelected').alt=p.name+' photo '+(i+1);thumbs.querySelectorAll('button').forEach((x,n)=>x.classList.toggle('active',n===i));});
+         }
+       }
+       probe();
+     }
    }
  }
  // Video slideshow. Add video objects to site-config.js. No video is uploaded to a server by this template.

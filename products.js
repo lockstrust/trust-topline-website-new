@@ -5,7 +5,7 @@ window.PRODUCTS = [
     "name": "Tri-Bolt",
     "category": "Main Door Locks",
     "model": "Door Defender",
-    "image": "assets/products/tri-bolt.jpg",
+    "image": "assets/products/tri-bolt/01.jpg",
     "short": "A multi-bolt main door lock from the Door Defender range.",
     "description": "Designed for main-door security, with the finishes and operating combinations shown in the TRUST TOPLINE catalogue.",
     "specs": [
@@ -31,7 +31,7 @@ window.PRODUCTS = [
     "name": "Magnum",
     "category": "Main Door Locks",
     "model": "Door Defender",
-    "image": "assets/products/magnum.jpg",
+    "image": "assets/products/magnum/01.jpg",
     "short": "A main door lock from the Door Defender range.",
     "description": "Designed for main-door security, with the finishes and operating combinations shown in the TRUST TOPLINE catalogue.",
     "specs": [
@@ -57,7 +57,7 @@ window.PRODUCTS = [
     "name": "Rim Latch",
     "category": "Main Door Locks",
     "model": "Door Defender",
-    "image": "assets/products/rim-latch.jpg",
+    "image": "assets/products/rim-latch/01.jpg",
     "short": "A rim latch main door lock from the Door Defender range.",
     "description": "Designed for main-door use. The catalogue lists one-side key operation.",
     "specs": [
@@ -82,7 +82,7 @@ window.PRODUCTS = [
     "name": "Oreo",
     "category": "Mortice Sets",
     "model": "Stainless Steel Mortice Set",
-    "image": "assets/products/oreo.jpg",
+    "image": "assets/products/oreo/01.jpg",
     "short": "Oreo stainless steel mortice set.",
     "description": "A TRUST TOPLINE stainless steel mortice set. Available finishes and combinations are listed below as shown in the catalogue.",
     "specs": [
@@ -114,7 +114,7 @@ window.PRODUCTS = [
     "name": "Oscar",
     "category": "Mortice Sets",
     "model": "Stainless Steel Mortice Set",
-    "image": "assets/products/oscar.jpg",
+    "image": "assets/products/oscar/01.jpg",
     "short": "Oscar stainless steel mortice set.",
     "description": "A TRUST TOPLINE stainless steel mortice set. Available finishes and combinations are listed below as shown in the catalogue.",
     "specs": [
@@ -146,7 +146,7 @@ window.PRODUCTS = [
     "name": "Crysta",
     "category": "Mortice Sets",
     "model": "Stainless Steel Mortice Set",
-    "image": "assets/products/crysta.jpg",
+    "image": "assets/products/crysta/01.jpg",
     "short": "Crysta stainless steel mortice set.",
     "description": "A TRUST TOPLINE stainless steel mortice set. Available finishes and combinations are listed below as shown in the catalogue.",
     "specs": [
@@ -178,7 +178,7 @@ window.PRODUCTS = [
     "name": "Lego",
     "category": "Mortice Sets",
     "model": "Stainless Steel Mortice Set",
-    "image": "assets/products/lego.jpg",
+    "image": "assets/products/lego/01.jpg",
     "short": "Lego stainless steel mortice set.",
     "description": "A TRUST TOPLINE stainless steel mortice set. Available finishes and combinations are listed below as shown in the catalogue.",
     "specs": [
@@ -210,7 +210,7 @@ window.PRODUCTS = [
     "name": "Kia",
     "category": "Mortice Sets",
     "model": "Stainless Steel Mortice Set",
-    "image": "assets/products/kia.jpg",
+    "image": "assets/products/kia/01.jpg",
     "short": "Kia stainless steel mortice set.",
     "description": "A TRUST TOPLINE stainless steel mortice set. Available finishes and combinations are listed below as shown in the catalogue.",
     "specs": [
@@ -242,7 +242,7 @@ window.PRODUCTS = [
     "name": "Scorpio",
     "category": "Mortice Sets",
     "model": "Stainless Steel Mortice Set",
-    "image": "assets/products/scorpio.jpg",
+    "image": "assets/products/scorpio/01.jpg",
     "short": "Scorpio stainless steel mortice set.",
     "description": "A TRUST TOPLINE stainless steel mortice set. Available finishes and combinations are listed below as shown in the catalogue.",
     "specs": [
@@ -274,7 +274,7 @@ window.PRODUCTS = [
     "name": "Duster",
     "category": "Mortice Sets",
     "model": "Stainless Steel Mortice Set",
-    "image": "assets/products/duster.jpg",
+    "image": "assets/products/duster/01.jpg",
     "short": "Duster stainless steel mortice set.",
     "description": "A TRUST TOPLINE stainless steel mortice set. Available finishes and combinations are listed below as shown in the catalogue.",
     "specs": [
@@ -306,7 +306,7 @@ window.PRODUCTS = [
     "name": "Elite",
     "category": "Mortice Sets",
     "model": "Stainless Steel Mortice Set",
-    "image": "assets/products/elite.jpg",
+    "image": "assets/products/elite/01.jpg",
     "short": "Elite stainless steel mortice set.",
     "description": "A TRUST TOPLINE stainless steel mortice set. Available finishes and combinations are listed below as shown in the catalogue.",
     "specs": [
@@ -338,7 +338,7 @@ window.PRODUCTS = [
     "name": "Thar",
     "category": "Mortice Sets",
     "model": "Stainless Steel Mortice Set",
-    "image": "assets/products/thar.jpg",
+    "image": "assets/products/thar/01.jpg",
     "short": "Thar stainless steel mortice set.",
     "description": "A TRUST TOPLINE stainless steel mortice set. Available finishes and combinations are listed below as shown in the catalogue.",
     "specs": [
@@ -370,7 +370,7 @@ window.PRODUCTS = [
     "name": "Ryder",
     "category": "Mortice Sets",
     "model": "Stainless Steel Mortice Set",
-    "image": "assets/products/ryder.jpg",
+    "image": "assets/products/ryder/01.jpg",
     "short": "Ryder stainless steel mortice set.",
     "description": "A TRUST TOPLINE stainless steel mortice set. Available finishes and combinations are listed below as shown in the catalogue.",
     "specs": [
@@ -402,7 +402,7 @@ window.PRODUCTS = [
     "name": "Sonata",
     "category": "Mortice Sets",
     "model": "Stainless Steel Mortice Set",
-    "image": "assets/products/sonata.jpg",
+    "image": "assets/products/sonata/01.jpg",
     "short": "Sonata stainless steel mortice set.",
     "description": "A TRUST TOPLINE stainless steel mortice set. Available finishes and combinations are listed below as shown in the catalogue.",
     "specs": [
@@ -434,7 +434,7 @@ window.PRODUCTS = [
     "name": "Eco-Lockcase",
     "category": "Lock Cases",
     "model": "Lock Case",
-    "image": "assets/products/eco-lockcase.jpg",
+    "image": "assets/products/eco-lockcase/01.jpg",
     "short": "Economical in price. Superior in performance.",
     "description": "Built with precision and presented in the catalogue as an economical lockcase option.",
     "specs": [
@@ -458,7 +458,7 @@ window.PRODUCTS = [
     "name": "Euro-Profile Cylinder",
     "category": "Cylinders",
     "model": "100% Brass Cylinder",
-    "image": "assets/products/euro-profile-cylinder.jpg",
+    "image": "assets/products/euro-profile-cylinder/01.jpg",
     "short": "A euro-profile cylinder with 100% brass construction.",
     "description": "The catalogue describes this euro-profile cylinder as 100% brass, with brass keys.",
     "specs": [
@@ -490,7 +490,7 @@ window.PRODUCTS = [
     "name": "Cyll. Sliding — Ultra Key",
     "category": "Cupboard Locks",
     "model": "Cupboard Lock",
-    "image": "assets/products/cupboard-sliding-ultra-key.jpg",
+    "image": "assets/products/cupboard-sliding-ultra-key/01.jpg",
     "short": "Cyll. Sliding — Ultra Key cupboard lock.",
     "description": "A cupboard lock from the TRUST TOPLINE catalogue.",
     "specs": [
@@ -518,7 +518,7 @@ window.PRODUCTS = [
     "name": "Cyll. Sliding — Wave Key",
     "category": "Cupboard Locks",
     "model": "Cupboard Lock",
-    "image": "assets/products/cupboard-sliding-wave-key.jpg",
+    "image": "assets/products/cupboard-sliding-wave-key/01.jpg",
     "short": "Cyll. Sliding — Wave Key cupboard lock.",
     "description": "A cupboard lock from the TRUST TOPLINE catalogue.",
     "specs": [
@@ -546,7 +546,7 @@ window.PRODUCTS = [
     "name": "Butterfly Ivory",
     "category": "Cupboard Locks",
     "model": "Cupboard Lock",
-    "image": "assets/products/butterfly-ivory-cupboard-lock.jpg",
+    "image": "assets/products/butterfly-ivory-cupboard-lock/01.jpg",
     "short": "Butterfly Ivory cupboard lock.",
     "description": "A cupboard lock from the TRUST TOPLINE catalogue.",
     "specs": [
@@ -574,7 +574,7 @@ window.PRODUCTS = [
     "name": "Guru",
     "category": "Cupboard Locks",
     "model": "Cupboard Lock",
-    "image": "assets/products/guru-cupboard-lock.jpg",
+    "image": "assets/products/guru-cupboard-lock/01.jpg",
     "short": "Guru cupboard lock.",
     "description": "A cupboard lock from the TRUST TOPLINE catalogue.",
     "specs": [
@@ -602,7 +602,7 @@ window.PRODUCTS = [
     "name": "Rex",
     "category": "Cupboard Locks",
     "model": "Cupboard Lock",
-    "image": "assets/products/rex-cupboard-lock.jpg",
+    "image": "assets/products/rex-cupboard-lock/01.jpg",
     "short": "Rex cupboard lock.",
     "description": "A cupboard lock from the TRUST TOPLINE catalogue.",
     "specs": [
@@ -630,7 +630,7 @@ window.PRODUCTS = [
     "name": "Profile Sliding",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/profile-sliding-drawer-lock.jpg",
+    "image": "assets/products/profile-sliding-drawer-lock/01.jpg",
     "short": "Profile Sliding drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
@@ -658,7 +658,7 @@ window.PRODUCTS = [
     "name": "Push Lock",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/push-lock.jpg",
+    "image": "assets/products/push-lock/01.jpg",
     "short": "Push Lock drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
@@ -686,7 +686,7 @@ window.PRODUCTS = [
     "name": "TFL 009",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/tfl-009.jpg",
+    "image": "assets/products/tfl-009/01.jpg",
     "short": "TFL 009 drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
@@ -714,7 +714,7 @@ window.PRODUCTS = [
     "name": "Lava",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/lava.jpg",
+    "image": "assets/products/lava/01.jpg",
     "short": "Lava drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
@@ -742,7 +742,7 @@ window.PRODUCTS = [
     "name": "Yuva — Black",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/yuva-black.jpg",
+    "image": "assets/products/yuva-black/01.jpg",
     "short": "Yuva — Black drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
@@ -770,7 +770,7 @@ window.PRODUCTS = [
     "name": "Yuva — Chrome",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/yuva-chrome.jpg",
+    "image": "assets/products/yuva-chrome/01.jpg",
     "short": "Yuva — Chrome drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
@@ -798,7 +798,7 @@ window.PRODUCTS = [
     "name": "Rock",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/rock.jpg",
+    "image": "assets/products/rock/01.jpg",
     "short": "Rock drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
@@ -826,7 +826,7 @@ window.PRODUCTS = [
     "name": "Butterfly",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/butterfly-drawer-lock.jpg",
+    "image": "assets/products/butterfly-drawer-lock/01.jpg",
     "short": "Butterfly drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
@@ -851,11 +851,11 @@ window.PRODUCTS = [
   },
   {
     "id": "cyl-sliding-23mm",
-    "name": "Cyll. Sliding — 23mm",
+    "name": "Round DT",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/cyl-sliding-23mm.jpg",
-    "short": "Cyll. Sliding — 23mm drawer lock.",
+    "image": "assets/products/cyl-sliding-23mm/01.jpg",
+    "short": "Round DT drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
       [
@@ -879,11 +879,11 @@ window.PRODUCTS = [
   },
   {
     "id": "cyl-sliding-32mm",
-    "name": "Cyll. Sliding — 32mm",
+    "name": "Girraffe 32 mm",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/cyl-sliding-32mm.jpg",
-    "short": "Cyll. Sliding — 32mm drawer lock.",
+    "image": "assets/products/cyl-sliding-32mm/01.jpg",
+    "short": "Girraffe 32 mm drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
       [
@@ -910,7 +910,7 @@ window.PRODUCTS = [
     "name": "Round C.P.",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/round-cp.jpg",
+    "image": "assets/products/round-cp/01.jpg",
     "short": "Round C.P. drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
@@ -938,7 +938,7 @@ window.PRODUCTS = [
     "name": "Cranke C.P.",
     "category": "Multipurpose & Drawer Locks",
     "model": "Drawer Lock",
-    "image": "assets/products/cranke-cp.jpg",
+    "image": "assets/products/cranke-cp/01.jpg",
     "short": "Cranke C.P. drawer lock.",
     "description": "A drawer lock from the TRUST TOPLINE furniture-lock range.",
     "specs": [
