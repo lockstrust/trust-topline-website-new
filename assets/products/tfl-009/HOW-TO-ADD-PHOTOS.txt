@@ -1,0 +1,11 @@
+tfl-009
+
+This folder contains photos for this product.
+
+Keep the main photo as 01.jpg. Add more JPG photos using these exact names:
+02.jpg
+03.jpg
+04.jpg
+... up to 12.jpg
+
+The website automatically displays numbered photos on this product's detail page. Keep the numbers in order and do not leave gaps. Use JPG/JPEG photos.
